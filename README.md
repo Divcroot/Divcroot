@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hey, I’m a CS student grinding my way into full-stack dev. I like building real stuff, breaking it, fixing it, and learning in public. I’m currently working on<br>MERN stack projects, a real-time chat app, and a fully functional e-commerce website. I’m looking to collaborate on<br>Full-stack web apps, startup ideas, open-source projects, and anything MERN/React related. I’m looking for help with<br>System design basics, backend scaling, and writing cleaner production-level code. I’m currently learning<br>Advanced React, Node.js, MongoDB, Docker, and backend best practices
+I like building real stuff, breaking it, fixing it, and learning in public. I’m currently working on<br>MERN stack projects, a real-time chat app, and a fully functional e-commerce website. I’m looking to collaborate on<br>Full-stack web apps, startup ideas, open-source projects, and anything MERN/React related. I’m looking for help with<br>System design basics, backend scaling, and writing cleaner production-level code. I’m currently learning<br>Advanced React, Node.js, MongoDB, Docker, and backend best practices
 
 
 ## 🌐 Socials:
